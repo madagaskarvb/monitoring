@@ -1,6 +1,53 @@
 {
   "history": [
     {
+      "time": "2026-12-19T00:01:40.227Z",
+      "checks": [
+        {
+          "id": "git",
+          "ok": true,
+          "status": 200,
+          "ms": 384,
+          "error": ""
+        },
+        {
+          "id": "mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 98,
+          "error": ""
+        },
+        {
+          "id": "english",
+          "ok": true,
+          "status": 200,
+          "ms": 83,
+          "error": ""
+        },
+        {
+          "id": "sysprog",
+          "ok": true,
+          "status": 200,
+          "ms": 90,
+          "error": ""
+        },
+        {
+          "id": "sphinx",
+          "ok": true,
+          "status": 200,
+          "ms": 59,
+          "error": ""
+        },
+        {
+          "id": "staryy",
+          "ok": false,
+          "status": 404,
+          "ms": 34,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-18T00:05:53.071Z",
       "checks": [
         {
@@ -1359,60 +1406,6 @@
           "ok": false,
           "status": 404,
           "ms": 66,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-19T18:48:19.838Z",
-      "checks": [
-        {
-          "id": "git",
-          "ok": true,
-          "status": 200,
-          "ms": 357,
-          "error": ""
-        },
-        {
-          "id": "mongodb",
-          "ok": true,
-          "status": 200,
-          "ms": 99,
-          "error": ""
-        },
-        {
-          "id": "english",
-          "ok": true,
-          "status": 200,
-          "ms": 68,
-          "error": ""
-        },
-        {
-          "id": "sysprog",
-          "ok": true,
-          "status": 200,
-          "ms": 245,
-          "error": ""
-        },
-        {
-          "id": "sphinx",
-          "ok": true,
-          "status": 200,
-          "ms": 74,
-          "error": ""
-        },
-        {
-          "id": "staryy",
-          "ok": false,
-          "status": 404,
-          "ms": 37,
-          "error": ""
-        },
-        {
-          "id": "monitoring-test",
-          "ok": false,
-          "status": 404,
-          "ms": 44,
           "error": ""
         }
       ]
