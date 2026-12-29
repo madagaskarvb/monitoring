@@ -1,6 +1,53 @@
 {
   "history": [
     {
+      "time": "2026-12-29T03:22:45.830Z",
+      "checks": [
+        {
+          "id": "git",
+          "ok": true,
+          "status": 200,
+          "ms": 395,
+          "error": ""
+        },
+        {
+          "id": "mongodb",
+          "ok": true,
+          "status": 200,
+          "ms": 117,
+          "error": ""
+        },
+        {
+          "id": "english",
+          "ok": true,
+          "status": 200,
+          "ms": 117,
+          "error": ""
+        },
+        {
+          "id": "sysprog",
+          "ok": true,
+          "status": 200,
+          "ms": 232,
+          "error": ""
+        },
+        {
+          "id": "sphinx",
+          "ok": true,
+          "status": 200,
+          "ms": 93,
+          "error": ""
+        },
+        {
+          "id": "staryy",
+          "ok": false,
+          "status": 404,
+          "ms": 82,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-28T00:28:20.551Z",
       "checks": [
         {
@@ -1359,53 +1406,6 @@
           "ok": false,
           "status": 404,
           "ms": 47,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-29T01:47:02.281Z",
-      "checks": [
-        {
-          "id": "git",
-          "ok": true,
-          "status": 200,
-          "ms": 257,
-          "error": ""
-        },
-        {
-          "id": "mongodb",
-          "ok": true,
-          "status": 200,
-          "ms": 151,
-          "error": ""
-        },
-        {
-          "id": "english",
-          "ok": true,
-          "status": 200,
-          "ms": 129,
-          "error": ""
-        },
-        {
-          "id": "sysprog",
-          "ok": true,
-          "status": 200,
-          "ms": 123,
-          "error": ""
-        },
-        {
-          "id": "sphinx",
-          "ok": true,
-          "status": 200,
-          "ms": 116,
-          "error": ""
-        },
-        {
-          "id": "staryy",
-          "ok": false,
-          "status": 404,
-          "ms": 90,
           "error": ""
         }
       ]
